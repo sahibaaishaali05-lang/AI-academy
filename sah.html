@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Academy • Learn Artificial Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/1920/1080?random=50');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <h1 class="text-3xl font-bold flex items-center gap-2">
+                <i class="fa-solid fa-brain text-sky-400"></i> AI Academy
+            </h1>
+            <div class="flex gap-8 text-lg">
+                <a href="#intro" class="hover:text-sky-400 transition">Introduction</a>
+                <a href="#types" class="hover:text-sky-400 transition">Types of AI</a>
+                <a href="#applications" class="hover:text-sky-400 transition">Applications</a>
+                <a href="#future" class="hover:text-sky-400 transition">Future of AI</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-6xl font-bold mb-6">Master Artificial Intelligence</h2>
+            <p class="text-2xl mb-8">From Narrow AI to Super Intelligence — Learn in the simplest way possible</p>
+            <a href="#types" class="bg-sky-500 hover:bg-sky-600 px-10 py-4 rounded-full text-lg font-semibold transition inline-block">
+                Start Learning
+            </a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section id="intro" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold text-center mb-12">What is Artificial Intelligence?</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-lg">
+                <p>Artificial Intelligence (AI) is the ability of machines to perform tasks that typically require human intelligence — such as <strong>learning, reasoning, problem-solving, perception, and creativity</strong>.</p>
+                <p>AI is not just one technology — it's a broad field that includes Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and more.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-xl">
+                <h3 class="text-2xl font-semibold mb-4">Key Milestones</h3>
+                <ul class="space-y-4">
+                    <li><strong>1956</strong> — Birth of AI at Dartmouth Conference</li>
+                    <li><strong>2011</strong> — IBM Watson wins Jeopardy!</li>
+                    <li><strong>2016</strong> — AlphaGo defeats world champion in Go</li>
+                    <li><strong>2022-2025</strong> — Rise of Generative AI (ChatGPT, Grok, Claude, etc.)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of AI -->
+    <section id="types" class="bg-slate-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Types of Artificial Intelligence</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Narrow AI -->
+                <div class="bg-slate-800 rounded-3xl p-10 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold mb-4 text-sky-400">1. Narrow AI (Weak AI)</h3>
+                    <p class="mb-6">Designed to perform a specific task. It cannot do anything beyond its training.</p>
+                    <p><strong>Examples:</strong> Siri, Google Assistant, Face Recognition, Recommendation Systems, Chatbots, Self-driving cars (current level)</p>
+                    <p class="mt-6 text-sm text-gray-400">Most AI we use today is Narrow AI.</p>
+                </div>
+
+                <!-- General AI -->
+                <div class="bg-slate-800 rounded-3xl p-10 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold mb-4 text-emerald-400">2. General AI (Strong AI)</h3>
+                    <p class="mb-6">Can understand, learn, and apply knowledge across different domains like a human.</p>
+                    <p><strong>Status:</strong> Still theoretical / in development</p>
+                    <p><strong>Capabilities:</strong> Reasoning, common sense, creativity, emotional intelligence</p>
+                </div>
+
+                <!-- Super AI -->
+                <div class="bg-slate-800 rounded-3xl p-10 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold mb-4 text-amber-400">3. Super AI</h3>
+                    <p class="mb-6">Surpasses human intelligence in every aspect — creativity, problem-solving, scientific discovery, and more.</p>
+                    <p><strong>Status:</strong> Purely theoretical (future concept)</p>
+                    <p><strong>Concern:</strong> Existential risk, ethics, and control</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section id="applications" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold text-center mb-12">Real-World Applications</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="card bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3">Healthcare</h3>
+                <p>Early disease detection, medical imaging analysis, drug discovery, virtual nurses.</p>
+            </div>
+            <div class="card bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3">Education</h3>
+                <p>Personalized learning, intelligent tutoring systems, automated grading.</p>
+            </div>
+            <div class="card bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+                <h3 class="text-xl font-semibold mb-3">Business</h3>
+                <p>Customer service chatbots, fraud detection, predictive analytics, automation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future -->
+    <section id="future" class="bg-gradient-to-br from-sky-900 to-slate-900 text-white py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">The Future of AI</h2>
+            <p class="text-lg leading-relaxed mb-10">
+                AI is evolving rapidly. We are moving from systems that follow rules to systems that can truly think, create, and possibly feel. 
+                The next decade will bring breakthroughs in AGI (Artificial General Intelligence) and ethical AI development.
+            </p>
+            <div class="inline-block bg-white/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-white/20">
+                <p class="text-sky-300 font-medium">“The question is not whether AI will surpass humans, but how we will work together.”</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-gray-400 py-12 text-center">
+        <p class="text-lg">© 2026 AI Academy • Made for Learning & Education</p>
+        <p class="mt-2">Building the future, one concept at a time.</p>
+    </footer>
+
+</body>
+</html>
